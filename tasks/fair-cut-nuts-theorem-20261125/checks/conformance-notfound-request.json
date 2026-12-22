@@ -1,0 +1,4 @@
+{"cases":[
+ {"alpha":{"a":{"den":"1","num":"-65540"},"b":{"den":"1","num":"1"},"d":"4295491601"},"family":"rotation","label":"rot-alg:d=4295491601:a=-65540:b=1:n=4","n":"4","split":"exploration"},
+ {"alpha":{"a":{"den":"200000","num":"1"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=1:q=200000:n=4","n":"4","split":"exploration"}
+],"schemaVersion":"1"}

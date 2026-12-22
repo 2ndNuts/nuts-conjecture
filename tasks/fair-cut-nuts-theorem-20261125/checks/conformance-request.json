@@ -1,0 +1,22 @@
+{"cases":[
+ {"alpha":{"a":{"den":"2","num":"3"},"b":{"den":"2","num":"-1"},"d":"5"},"family":"rotation","label":"rot-alg:d=5:a=3/2:b=-1/2:n=200","n":"200","split":"exploration"},
+ {"alpha":{"a":{"den":"2","num":"3"},"b":{"den":"2","num":"-1"},"d":"5"},"family":"rotation","label":"rot-alg:d=5:a=3/2:b=-1/2:n=178","n":"178","split":"exploration"},
+ {"alpha":{"a":{"den":"3","num":"-16"},"b":{"den":"3","num":"1"},"d":"282"},"family":"rotation","label":"rot-irr:d=282:c=3:n=160","n":"160","split":"exploration"},
+ {"alpha":{"a":{"den":"3","num":"-14"},"b":{"den":"3","num":"1"},"d":"203"},"family":"rotation","label":"rot-irr:d=203:c=3:n=4","n":"4","split":"exploration"},
+ {"alpha":{"a":{"den":"3","num":"-14"},"b":{"den":"3","num":"1"},"d":"203"},"family":"rotation","label":"rot-irr:d=203:c=3:n=8","n":"8","split":"exploration"},
+ {"alpha":{"a":{"den":"28","num":"1"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=1:q=28:n=28","n":"28","split":"exploration"},
+ {"alpha":{"a":{"den":"5","num":"1"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=1:q=5:n=8","n":"8","split":"exploration"},
+ {"alpha":{"a":{"den":"331","num":"127"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=127:q=331:n=1324","n":"1324","split":"exploration"},
+ {"alpha":{"a":{"den":"302","num":"113"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=113:q=302:n=302","n":"302","split":"exploration"},
+ {"alpha":{"a":{"den":"302","num":"113"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=113:q=302:n=74","n":"74","split":"exploration"},
+ {"alpha":{"a":{"den":"1900","num":"1"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=1:q=1900:n=20","n":"20","split":"exploration"},
+ {"alpha":{"a":{"den":"4999","num":"2"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=2:q=4999:n=20","n":"20","split":"exploration"},
+ {"alpha":{"a":{"den":"800","num":"1"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-cyc:k=200","n":"800","split":"exploration"},
+ {"family":"iid_control","label":"iid-fc:n=2","n":"2","split":"exploration"},
+ {"family":"iid_control","label":"iid-fc:n=6","n":"6","split":"exploration"},
+ {"family":"iid_control","label":"iid-fc:n=14","n":"14","split":"exploration"},
+ {"alpha":{"a":{"den":"5","num":"-14"},"b":{"den":"5","num":"1"},"d":"211"},"family":"rotation","label":"rot-irr:d=211:c=5:n=400","n":"400","split":"exploration"},
+ {"alpha":{"a":{"den":"2","num":"-1"},"b":{"den":"2","num":"1"},"d":"3"},"family":"rotation","label":"rot-irr:d=3:c=2:n=36","n":"36","split":"exploration"},
+ {"alpha":{"a":{"den":"14","num":"1"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=1:q=14:n=14","n":"14","split":"exploration"},
+ {"alpha":{"a":{"den":"5000","num":"1"},"b":{"den":"1","num":"0"},"d":"1"},"family":"rotation","label":"rot-rat:p=1:q=5000:n=4","n":"4","split":"exploration"}
+],"schemaVersion":"1"}

@@ -1,0 +1,178 @@
+{
+  "status": "OPENED",
+  "opened_at": "2026-11-25T20:04:18+0900",
+  "seed_hex": "83ad4cb86d24cbc41c6b51d995e326627b7d69f4ab8ccefbc827e05028c58caa",
+  "selected_labels": [
+    "rot-irr:d=178:c=4:n=4",
+    "rot-irr:d=55:c=5:n=4",
+    "rot-irr:d=33:c=4:n=4",
+    "rot-irr:d=103:c=2:n=8",
+    "rot-irr:d=79:c=4:n=18",
+    "rot-irr:d=43:c=5:n=50",
+    "rot-irr:d=29:c=5:n=18",
+    "rot-irr:d=154:c=5:n=112",
+    "rot-irr:d=73:c=4:n=86",
+    "rot-irr:d=78:c=5:n=120",
+    "rot-irr:d=154:c=4:n=300",
+    "rot-irr:d=59:c=2:n=322",
+    "rot-cyc:k=141",
+    "rot-cyc:k=118",
+    "rot-rat:p=102:q=227:n=454",
+    "rot-rat:p=86:q=193:n=772",
+    "rot-rat:p=72:q=223:n=448",
+    "rot-rat:p=70:q=179:n=362",
+    "rot-rat:p=94:q=285:n=572",
+    "rot-rat:p=26:q=135:n=268",
+    "rot-rat:p=110:q=289:n=288",
+    "iid-fc:n=18"
+  ],
+  "sealed_files_unchanged": {
+    "experiments/fair_cut_nuts_theorem.mjs": true,
+    "experiments/fair_cut_nuts_theorem.py": true,
+    "referent-table-fair-cut-nuts-theorem-20261125.md": true,
+    "research/fair-cut-nuts-theorem.md": true,
+    "results/fair_cut_nuts_theorem_exact.json": true,
+    "tasks/fair-cut-nuts-theorem-20261125/adopted-proposal.md": true,
+    "tasks/fair-cut-nuts-theorem-20261125/checks/registered-request.json": true,
+    "tasks/fair-cut-nuts-theorem-20261125/design-contract.md": true,
+    "tasks/fair-cut-nuts-theorem-20261125/task-contract.md": true,
+    "tests/fair_cut_nuts_theorem_node.test.mjs": true,
+    "tests/test_fair_cut_nuts_theorem.py": true
+  },
+  "holdout_request_unchanged": true,
+  "select_holdout_at_open": {
+    "seed": "83ad4cb86d24cbc41c6b51d995e326627b7d69f4ab8ccefbc827e05028c58caa",
+    "exit_a": 0,
+    "exit_b": 0,
+    "bytes_identical": true,
+    "stdout_sha256_a": "607542d88081289c2a933217c574aec14fbc70dd4c77472151ef33969559c02a",
+    "stdout_sha256_b": "607542d88081289c2a933217c574aec14fbc70dd4c77472151ef33969559c02a",
+    "cases_a": 22,
+    "cases_b": 22,
+    "ok": true,
+    "matches_sealed_request": true
+  },
+  "layer_problems": [],
+  "comparison": {
+    "request": "tasks/fair-cut-nuts-theorem-20261125/checks/holdout-request.json",
+    "request_sha256": "607542d88081289c2a933217c574aec14fbc70dd4c77472151ef33969559c02a",
+    "exit_a": 0,
+    "exit_b": 0,
+    "seconds_a": 13.5,
+    "seconds_b": 9.2,
+    "stdout_sha256_a": "90079379821e2d33a4943cc3391e77b4d722b73eda9441c59efa8297c9cfb701",
+    "stdout_sha256_b": "90079379821e2d33a4943cc3391e77b4d722b73eda9441c59efa8297c9cfb701",
+    "bytes_identical": true,
+    "results_sha256_a": "3fd5d588ef545c72c207c5eaaf6aa86496cb5da1018e7396f2b9626a1ec3d3e6",
+    "results_sha256_b": "3fd5d588ef545c72c207c5eaaf6aa86496cb5da1018e7396f2b9626a1ec3d3e6",
+    "results_sha256_equal": true,
+    "cases_a": 22,
+    "cases_b": 22,
+    "requested_cases": 22,
+    "check_problems_a": [],
+    "check_problems_b": [],
+    "check_values_a": {
+      "true": 396,
+      "not_applicable": 92,
+      "other": 0
+    },
+    "gap_conditions_a": [
+      [
+        "rot-irr:d=178:c=4:n=4",
+        false
+      ],
+      [
+        "rot-irr:d=55:c=5:n=4",
+        false
+      ],
+      [
+        "rot-irr:d=33:c=4:n=4",
+        true
+      ],
+      [
+        "rot-irr:d=103:c=2:n=8",
+        true
+      ],
+      [
+        "rot-irr:d=79:c=4:n=18",
+        false
+      ],
+      [
+        "rot-irr:d=43:c=5:n=50",
+        true
+      ],
+      [
+        "rot-irr:d=29:c=5:n=18",
+        true
+      ],
+      [
+        "rot-irr:d=154:c=5:n=112",
+        true
+      ],
+      [
+        "rot-irr:d=73:c=4:n=86",
+        true
+      ],
+      [
+        "rot-irr:d=78:c=5:n=120",
+        false
+      ],
+      [
+        "rot-irr:d=154:c=4:n=300",
+        true
+      ],
+      [
+        "rot-irr:d=59:c=2:n=322",
+        true
+      ],
+      [
+        "rot-cyc:k=141",
+        true
+      ],
+      [
+        "rot-cyc:k=118",
+        true
+      ],
+      [
+        "rot-rat:p=102:q=227:n=454",
+        false
+      ],
+      [
+        "rot-rat:p=86:q=193:n=772",
+        false
+      ],
+      [
+        "rot-rat:p=72:q=223:n=448",
+        true
+      ],
+      [
+        "rot-rat:p=70:q=179:n=362",
+        true
+      ],
+      [
+        "rot-rat:p=94:q=285:n=572",
+        true
+      ],
+      [
+        "rot-rat:p=26:q=135:n=268",
+        true
+      ],
+      [
+        "rot-rat:p=110:q=289:n=288",
+        true
+      ],
+      [
+        "iid-fc:n=18",
+        null
+      ]
+    ]
+  },
+  "conditions": {
+    "1_sealed_files_unchanged": true,
+    "2_select_holdout_identical": true,
+    "3_exit_zero_no_false_checks_and_applicability": true,
+    "4_results_sha256_equal": true,
+    "5_layer_gap_conditions": true
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,72 @@
+{
+  "status": "SEALED_NOT_OPENED",
+  "sealed_at": "2026-11-25T18:51:33+0900",
+  "seed_rule": "sha256('unknown-rotation-nuts-theorem-holdout-v1\\n' + 各行 '<パス> <sha256>\\n'（パスの昇順）)",
+  "seed_note": "種は封印の内容から一意に決まり、後から検算できる。ただし、封印の前にファイルを変えれば種も変わるので、選び直しが無かったことの証明にはならない。",
+  "sealed_sha256": {
+    "experiments/unknown_rotation_nuts_theorem.mjs": "6df42a84091ab84c52d3e5edd6401b91803025ec20412b5e01d66b5d9f859efa",
+    "experiments/unknown_rotation_nuts_theorem.py": "222ff7b8d321819dc40b4a1ac87e741289282facf24df1a7c260aa92755e0e1f",
+    "referent-table-unknown-rotation-nuts-theorem-20261125.md": "1be41a1256fffb679b779a42eb49a50c0133f9920bcb978e22e670696de01cb4",
+    "research/unknown-rotation-nuts-theorem.md": "013ae67cde6efe11b86112c6f0d4472a025edaaa328f3be8b35e6a5be829aba0",
+    "results/unknown_rotation_nuts_theorem_exact.json": "7a3ffc277662b71d7982ac26d1c1f1aca6cc0864e051e513ff82cb0b8f6c284e",
+    "tasks/unknown-rotation-nuts-theorem-20261125/adopted-proposal.md": "e11a8ad086f2ef813e66aa8f748c2acff07dd24eca5ee03827d7c44b155bc04e",
+    "tasks/unknown-rotation-nuts-theorem-20261125/checks/registered-request.json": "ba7bdd61110323ea606d486893111c686219ed84b031d03bc34139057fd7f92b",
+    "tasks/unknown-rotation-nuts-theorem-20261125/design-contract.md": "5dff2e30e33b4d0c992b3d746af5c8d3ee05ad5817bdfd36191ddcc12108667d",
+    "tasks/unknown-rotation-nuts-theorem-20261125/task-contract.md": "afea8d5771bb0833cdb16ff8f1d21f642737dec292f8ef421eb9e2ee5f346538",
+    "tests/test_unknown_rotation_nuts_theorem.py": "6b82c9c9fc35f4a328ddec2037d41df8020bfc4da4f84ed5f627526825d41973",
+    "tests/unknown_rotation_nuts_theorem_node.test.mjs": "0c8c0b7204200c4e0277c5c015abe9940d84981b260b17e0e1761e4441c85c5f"
+  },
+  "sealed_file_modified_at": {
+    "experiments/unknown_rotation_nuts_theorem.mjs": "2026-11-25T18:34:29+0900",
+    "experiments/unknown_rotation_nuts_theorem.py": "2026-11-25T18:39:00+0900",
+    "referent-table-unknown-rotation-nuts-theorem-20261125.md": "2026-11-25T16:51:07+0900",
+    "research/unknown-rotation-nuts-theorem.md": "2026-11-25T18:45:21+0900",
+    "results/unknown_rotation_nuts_theorem_exact.json": "2026-11-25T18:40:29+0900",
+    "tasks/unknown-rotation-nuts-theorem-20261125/adopted-proposal.md": "2026-11-25T17:57:45+0900",
+    "tasks/unknown-rotation-nuts-theorem-20261125/checks/registered-request.json": "2026-11-25T16:53:10+0900",
+    "tasks/unknown-rotation-nuts-theorem-20261125/design-contract.md": "2026-11-25T16:44:05+0900",
+    "tasks/unknown-rotation-nuts-theorem-20261125/task-contract.md": "2026-11-25T16:51:35+0900",
+    "tests/test_unknown_rotation_nuts_theorem.py": "2026-11-25T18:39:25+0900",
+    "tests/unknown_rotation_nuts_theorem_node.test.mjs": "2026-11-25T18:31:43+0900"
+  },
+  "seed_hex": "231ad20414f42d8477cb094616cadb7acbab8d61b897480f61ad5f05cad1227a",
+  "registered_results_sha256": "18a01bd6ea649d50259f1ce55d83aa0578b419563e650e2a494083d042f4915d",
+  "registered_check_values": {
+    "true": 811,
+    "not_applicable": 93,
+    "other": 0
+  },
+  "select_holdout_stdout_sha256": "b5f44bb1d6c26a88fca61eb9ae3aa6e222ce2c9e5bb56a92c871cb2ff15647a1",
+  "holdout_request": "tasks/unknown-rotation-nuts-theorem-20261125/checks/holdout-request.json",
+  "selected_labels": [
+    "unk:a=0:b=1/2:n=35",
+    "unk:a=0:b=1/2:n=37",
+    "unk:a=3/37:b=17/37:n=16",
+    "unk:a=4/37:b=16/37:n=20",
+    "unk:a=1/37:b=15/37:n=22",
+    "unk:a=6/23:b=11/23:n=18",
+    "unk:a=5/37:b=11/37:n=18",
+    "unk:a=6/23:b=9/23:n=15",
+    "unk:a=15/37:b=17/37:n=34",
+    "unk:a=5/29:b=8/29:n=24",
+    "unk:a=10/29:b=12/29:n=22",
+    "unk:a=0:b=9/31:n=23",
+    "unk:a=0:b=8/37:n=28",
+    "unk:a=5/23:b=1/2:n=28",
+    "unk:a=8/31:b=1/2:n=27",
+    "unk:a=4/37:b=29/74:n=16",
+    "unk:a=5/37:b=27/74:n=28",
+    "unk:a=9/37:b=15/37:n=5",
+    "unk:a=2/29:b=10/29:n=10",
+    "unk:a=2/31:b=7/31:n=6",
+    "iid-unk:a=3/23:b=5/23:n=8",
+    "iid-unk:a=0:b=1/2:n=15"
+  ],
+  "acceptance": [
+    "封印した全てのファイルのSHA-256が、実行の時点で封印のときと同じである",
+    "実装Aと実装Bの select-holdout の出力が、封印のときも開封のときも、バイトで一致する",
+    "選ばれた全ての条件で、二つの実装が終了コード0で終わり、checks に false が無く、\"not_applicable\" が Design Contract の10.4節の適用の条件どおりである",
+    "二つの実装の results_sha256 が一致する",
+    "一件でも満たさない場合は不合格として記録し、条件、合格条件、封印したファイルは変えない"
+  ]
+}

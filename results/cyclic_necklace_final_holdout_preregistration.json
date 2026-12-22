@@ -1,0 +1,11 @@
+{
+  "status": "SEALED_BEFORE_EXECUTION",
+  "sealed_at": "2026-08-10T21:33:22+09:00",
+  "selection_method": "openssl rand -hex 16; Python random.Random(int(seed,16)).sample(range(101,161),3); sorted",
+  "random_seed_hex": "2070e1141dfebb81cd1d45d28f8061e4",
+  "holdout_k": [115, 119, 139],
+  "source_sha256": "0e12c987e9ddcf5bded11d652d2dd7c43561ac481ab16bc76c313518a63a7fc9",
+  "test_sha256": "f08fba77669d04d5f34e4845542c4e4fd40e95b0539db0d7928b089369f449a3",
+  "unopened_at_seal": true,
+  "acceptance": "verify_case(k) returns all checks true and exact Brier formula for every sealed k; no source or test edit is permitted between this seal and execution"
+}

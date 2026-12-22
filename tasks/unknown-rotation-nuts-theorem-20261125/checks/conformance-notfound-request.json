@@ -1,0 +1,3 @@
+{"cases":[
+ {"a":{"den":"400","num":"99"},"b":{"den":"400","num":"101"},"family":"unknown_rotation","label":"unk:a=99/400:b=101/400:n=4","n":"4","split":"exploration"}
+],"schemaVersion":"1"}

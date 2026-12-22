@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "classification": "tracked holdout recorded after implementation; not a preregistered blind holdout",
+  "recorded_at": "2026-08-10T21:27:02+09:00",
+  "command": "PYTHONDONTWRITEBYTECODE=1 python3 experiments/cyclic_necklace_theorem.py --check-artifact results/cyclic_necklace_theorem_exact.json",
+  "check_output": "CYCLIC_NECKLACE_ARTIFACT=PASS",
+  "source": {
+    "path": "experiments/cyclic_necklace_theorem.py",
+    "sha256": "0e12c987e9ddcf5bded11d652d2dd7c43561ac481ab16bc76c313518a63a7fc9"
+  },
+  "exact_artifact": {
+    "path": "results/cyclic_necklace_theorem_exact.json",
+    "sha256": "c6a7a79882917971211a3a90b1002229a735330f954d720a58ab12b9aefcf4ce"
+  },
+  "runtime": {
+    "executable": "/usr/local/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/bin/python3.14",
+    "python_version": "3.14.6",
+    "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O"
+  },
+  "tracked_k": [37, 53, 97],
+  "first_tracked_results": [
+    {
+      "k": 37,
+      "N": 148,
+      "all_checks_passed": true,
+      "q_face_brier_risk": "73/5476",
+      "mutual_information_bits": 0.10327508457163546,
+      "phase_signature_sha256": "c4365cbfda74a6411e101ce51d682d5f701a8fc2cd8358d98b0464c712247d6b",
+      "selection_signature_sha256": "0423d9129c59f44ec7d95bf55abb9fa062ed1a9ec12d45ec288025679d25416b"
+    },
+    {
+      "k": 53,
+      "N": 212,
+      "all_checks_passed": true,
+      "q_face_brier_risk": "105/11236",
+      "mutual_information_bits": 0.07701687574298335,
+      "phase_signature_sha256": "303f6b59d510154854ec5fc1f3b1892df3c426f78c9a885935c10d12eb9b4e9a",
+      "selection_signature_sha256": "a1b70391d2475aab345675fce197c2593b11b002bb3a939d8b62bfc4cb1e65dc"
+    },
+    {
+      "k": 97,
+      "N": 388,
+      "all_checks_passed": true,
+      "q_face_brier_risk": "193/37636",
+      "mutual_information_bits": 0.046592181399810535,
+      "phase_signature_sha256": "9680a474655e71cfdf8961399bfd9e98a1ba425e23910d4e0f83abd09557777e",
+      "selection_signature_sha256": "615e0de93f040284827cb58cc7290fb34e8685d6e65cc10759d4785f5deaec07"
+    }
+  ],
+  "limits": [
+    "This record was created after the implementation existed.",
+    "It preserves the first result tracked with this source hash; it does not establish blind preregistration.",
+    "The analytic theorem is for every positive integer k and does not depend on these three cases."
+  ]
+}

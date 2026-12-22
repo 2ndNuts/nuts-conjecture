@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "theorem": "周期ネックレス両必須相乗形ナッツ定理",
+  "status": "PASS",
+  "opened_at_utc": "2026-08-10T13:41:59Z",
+  "preregistration": "cyclic_necklace_synergy_final_holdout_preregistration.json",
+  "preregistration_sha256": "57365f1938a7601b523c9d2ad6bb1b8af7311b4c9a54ad5f9bd37a81a39b95d1",
+  "selected_k": [104, 161, 164],
+  "sealed_hashes_before_open": "PASS",
+  "sealed_hashes_after_open": "PASS",
+  "source_test_runner_or_exact_artifact_edits_between_seal_and_open": false,
+  "acceptance_summary": {
+    "python_all_checks_true": true,
+    "python_check_count_per_case": 29,
+    "typescript_all_predictions_exact": true,
+    "state_counts_equal_4k_in_both_implementations": true,
+    "brier_closed_forms_match": true,
+    "log_closed_forms_match_within_1e-12": true,
+    "ambiguous_group_counts_are_2_2_0": true,
+    "overall": "PASS"
+  },
+  "cases": [
+    {
+      "k": 104,
+      "N": 416,
+      "state_count": 416,
+      "python_all_checks_true": true,
+      "brier_risks": {
+        "B": {"exact": "207/43264", "typescript": 0.004784578402366855},
+        "BV": {"exact": "103/21632", "typescript": 0.0047614644970414115},
+        "BCbar": {"exact": "1/416", "typescript": 0.002403846153846154},
+        "BVCbar": {"exact": "0/1", "typescript": 0}
+      },
+      "log_risks_bits": {
+        "B": 0.04394067870666745,
+        "BV": 0.039116232628856135,
+        "BCbar": 0.009615384615384616,
+        "BVCbar": 0
+      },
+      "ambiguous_group_counts": {"BV": 2, "BCbar": 2, "BVCbar": 0},
+      "phase_signature_sha256": "a1253df37c0c6ddf45a88cd146cff4130768b54bdb0e5b07d8f2731b2b1b9467",
+      "future_signature_sha256": "124caa38a8ee086568bdfde845cfd074b95a192dbbf7a5d6dbf722d399ec978d",
+      "probe_signature_sha256": "1509579ab6477f277d7fbc0643498171de0c2a8f592f1c78b7d16839de85b1e6"
+    },
+    {
+      "k": 161,
+      "N": 644,
+      "state_count": 644,
+      "python_all_checks_true": true,
+      "brier_risks": {
+        "B": {"exact": "321/103684", "typescript": 0.003095945372477889},
+        "BV": {"exact": "80/25921", "typescript": 0.003086300682844029},
+        "BCbar": {"exact": "1/644", "typescript": 0.0015527950310559005},
+        "BVCbar": {"exact": "0/1", "typescript": 0}
+      },
+      "log_risks_bits": {
+        "B": 0.030345867660395296,
+        "BV": 0.027233298740606725,
+        "BCbar": 0.006211180124223602,
+        "BVCbar": 0
+      },
+      "ambiguous_group_counts": {"BV": 2, "BCbar": 2, "BVCbar": 0},
+      "phase_signature_sha256": "623da18ffa5cd83f5cc245fd7ae1126e96855feb0899377248e54a9d28d927d9",
+      "future_signature_sha256": "f33301595f6fd4120f969e8ec0a9667d875573e203536c8fd465bbe08c7cf189",
+      "probe_signature_sha256": "7bc14db2399c8b8d809d81f117f8ade90fc5a748d4a7846e2845ab0484d4f5df"
+    },
+    {
+      "k": 164,
+      "N": 656,
+      "state_count": 656,
+      "python_all_checks_true": true,
+      "brier_risks": {
+        "B": {"exact": "327/107584", "typescript": 0.0030394854253420595},
+        "BV": {"exact": "163/53792", "typescript": 0.00303019036287924},
+        "BCbar": {"exact": "1/656", "typescript": 0.001524390243902439},
+        "BVCbar": {"exact": "0/1", "typescript": 0}
+      },
+      "log_risks_bits": {
+        "B": 0.029872090173348978,
+        "BV": 0.02681658420030515,
+        "BCbar": 0.006097560975609756,
+        "BVCbar": 0
+      },
+      "ambiguous_group_counts": {"BV": 2, "BCbar": 2, "BVCbar": 0},
+      "phase_signature_sha256": "d180eef18392998d535b72d93e8c4838302156927847d1645f9b30f14f233dda",
+      "future_signature_sha256": "5af7dcad473b94e361f576d37f471cc554ae821a08973f0c8a90833d0cce73f2",
+      "probe_signature_sha256": "315f4821cf255c92ba7e4b463923a244573cfb92ed0141cb67d36196bf4b5cf7"
+    }
+  ],
+  "claim_boundary": [
+    "This holdout tests unused k parameters in the fixed periodic family; it is not evidence for arbitrary stochastic processes.",
+    "The integrated representation factorizes 4k causal states and does not compress their count.",
+    "Full-history Bayes already has zero risk because the target repeats x_0 under the known period.",
+    "The virtual convergence-point generalization remains a separate unproved hypothesis."
+  ]
+}

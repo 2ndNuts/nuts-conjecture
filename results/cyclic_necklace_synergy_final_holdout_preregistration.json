@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "theorem": "周期ネックレス両必須相乗形ナッツ定理",
+  "status": "SEALED_NOT_OPENED",
+  "sealed_at_utc": "2026-08-10T13:40:50Z",
+  "seed_hex": "56963331b353a375e6f8b1a25d23d4b1",
+  "selection": {
+    "mother_range": "integer k from 101 through 180 inclusive",
+    "excluded_k": [115, 119, 139],
+    "exclusion_reason": "used by the earlier cyclic-necklace theorem final holdout",
+    "method": "sorted(random.Random(int(seed_hex, 16)).sample([k for k in range(101, 181) if k not in {115,119,139}], 3))",
+    "selected_k": [104, 161, 164]
+  },
+  "sealed_sha256": {
+    "experiments/cyclic_necklace_synergy_theorem.py": "11e0ae04547f210b95765dc49c0702ff2d293359eac8c6bdf1ba268015801e6c",
+    "tests/test_cyclic_necklace_synergy_theorem.py": "0a2ddcfe0a95e635a1af4d82a5d5baab61c5cc87a37afa401d1cd5670c89075b",
+    "web/src/lib/cyclicNecklaceSynergy.ts": "d42ae3b7caf903bc5ba5f13a092f934c226141058075efed1651a5d56a97f58a",
+    "web/src/lib/cyclicNecklaceSynergy.test.ts": "c2fc32165ce1cfaacddde5ab4ce5ada56ed86b510088c114bd19a0956bb15aa1",
+    "tasks/audits/cyclic-necklace-synergy-holdout-runner.ts": "25c1e6a967503651194e33245008e83b2c922f1e9c55d924d4ff6eb77df1b212",
+    "results/cyclic_necklace_synergy_exact.json": "fcec11ca7345378a0f6748428160fb986931dd499ca28cce46add4615000c7a2"
+  },
+  "acceptance": [
+    "For every selected k, Python verify_case completes with every check true.",
+    "For every selected k, the independent TypeScript implementation has phaseCount=featureStateCount=recoveredPhaseCount=4k and allPredictionsExact=true.",
+    "Both implementations match the preregistered closed forms B=(2k-1)/(4k^2), BV=(k-1)/(2k^2), BCbar=1/(4k), BVCbar=0.",
+    "Both implementations match log risks h2(1/(2k)), h2(1/k)/2, 1/k, 0 within absolute tolerance 1e-12.",
+    "TypeScript ambiguous group counts are 2, 2, 0.",
+    "No sealed source, test, runner, or exact artifact changes between sealing and execution."
+  ],
+  "execution_order": [
+    "verify every sealed SHA-256",
+    "run Python verify_case for selected_k",
+    "run the sealed TypeScript holdout runner for selected_k",
+    "compare both outputs with the fixed acceptance rules",
+    "record failures without changing criteria or selected_k"
+  ]
+}

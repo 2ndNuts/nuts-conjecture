@@ -1,0 +1,11 @@
+{"cases":[
+ {"a":{"den":"8","num":"1"},"b":{"den":"8","num":"3"},"family":"unknown_rotation","label":"unk:a=1/8:b=3/8:n=2","n":"2","split":"exploration"},
+ {"a":{"den":"41","num":"1"},"b":{"den":"41","num":"2"},"family":"unknown_rotation","label":"unk:a=1/41:b=2/41:n=9","n":"9","split":"exploration"},
+ {"a":{"den":"41","num":"20"},"b":{"den":"2","num":"1"},"family":"unknown_rotation","label":"unk:a=20/41:b=1/2:n=12","n":"12","split":"exploration"},
+ {"a":{"den":"41","num":"10"},"b":{"den":"82","num":"21"},"family":"unknown_rotation","label":"unk:a=10/41:b=21/82:n=5","n":"5","split":"exploration"},
+ {"a":{"den":"41","num":"10"},"b":{"den":"41","num":"20"},"family":"unknown_rotation","label":"unk:a=10/41:b=20/41:n=12","n":"12","split":"exploration"},
+ {"a":{"den":"50","num":"1"},"b":{"den":"25","num":"12"},"family":"unknown_rotation","label":"unk:a=1/50:b=12/25:n=40","n":"40","split":"exploration"},
+ {"a":{"den":"41","num":"1"},"b":{"den":"41","num":"2"},"family":"iid_control","label":"iid-unk:a=1/41:b=2/41:n=7","n":"7","split":"exploration"},
+ {"a":{"den":"1","num":"0"},"b":{"den":"41","num":"3"},"family":"iid_control","label":"iid-unk:a=0:b=3/41:n=7","n":"7","split":"exploration"},
+ {"a":{"den":"8","num":"1"},"b":{"den":"8","num":"3"},"family":"iid_control","label":"iid-unk:a=1/8:b=3/8:n=15","n":"15","split":"exploration"}
+],"schemaVersion":"1"}

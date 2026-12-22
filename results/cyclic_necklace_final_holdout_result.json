@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "opened_at": "2026-08-10T21:34:17+09:00",
+  "preregistration_sha256": "10df1b0373b0a1a146f5e992983c8b696545c05a777d805c6e95a693e2395a20",
+  "source_sha256_before_and_after": "0e12c987e9ddcf5bded11d652d2dd7c43561ac481ab16bc76c313518a63a7fc9",
+  "test_sha256_before_and_after": "f08fba77669d04d5f34e4845542c4e4fd40e95b0539db0d7928b089369f449a3",
+  "source_or_test_edits_between_seal_and_open": false,
+  "execution_note": "The first reporting wrapper verified k=115 and then raised KeyError while requesting a nonexistent display key. No theorem source or test changed. The wrapper was corrected to read existing result keys and all three sealed k values were executed.",
+  "acceptance_pass": true,
+  "cases": [
+    {
+      "k": 115,
+      "N": 460,
+      "all_15_checks_pass": true,
+      "bc_state_count": 460,
+      "causal_state_count": 460,
+      "q_face_brier_risk": "229/52900",
+      "q_bc_brier_risk": "0/1",
+      "mutual_information_bits": 0.04036975757828752,
+      "phase_signature_sha256": "1267c518293f70d7240ab36130ab0850bb11a8d33a124180093c9b8a245ffabf",
+      "selection_signature_sha256": "0572504b18b7a4370d9a057523f2a35834f59207d0a583fe326476a10d5f1f30"
+    },
+    {
+      "k": 119,
+      "N": 476,
+      "all_15_checks_pass": true,
+      "bc_state_count": 476,
+      "causal_state_count": 476,
+      "q_face_brier_risk": "237/56644",
+      "q_bc_brier_risk": "0/1",
+      "mutual_information_bits": 0.039220494447072034,
+      "phase_signature_sha256": "5cdadab29aabc260a57a81ee6c31b051a2c313ff66efff34f61a14d6450714c4",
+      "selection_signature_sha256": "280d1db9c659541c1a9d2b27698fb976b757ad7ed45f32d254556f2c4d5ed9ef"
+    },
+    {
+      "k": 139,
+      "N": 556,
+      "all_15_checks_pass": true,
+      "bc_state_count": 556,
+      "causal_state_count": 556,
+      "q_face_brier_risk": "277/77284",
+      "q_bc_brier_risk": "0/1",
+      "mutual_information_bits": 0.03438502957377658,
+      "phase_signature_sha256": "a5f7a89941abcc8f135477e7d4bbdb499b3fdb9e1cd127bab68c92113e778b18",
+      "selection_signature_sha256": "6b8c1959a57934b7713fee7e8a1498cb8be98997d8b37263decc13cec325235f"
+    }
+  ]
+}
